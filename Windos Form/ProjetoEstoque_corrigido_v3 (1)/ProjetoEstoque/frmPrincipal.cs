@@ -53,5 +53,10 @@ namespace ProjetoEstoque
             frmProduto fp = new frmProduto();
             fp.ShowDialog();
         }
+
+        private void frmPrincipal_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

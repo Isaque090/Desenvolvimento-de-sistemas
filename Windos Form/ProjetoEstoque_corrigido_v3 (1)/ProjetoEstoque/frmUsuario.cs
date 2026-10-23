@@ -142,5 +142,18 @@ namespace ProjetoEstoque
         {
 
         }
+
+        private void btnPesquisar_Click(object sender, EventArgs e)
+        {
+            int cod, reg;
+            frmPesquisaUsuario fp = new frmPesquisaUsuario();
+            fp.ShowDialog();
+           cod = fp.getCodigo();
+            if(cod > 0)
+            {
+                reg = tb_usuarioBindingSource.Find("cd_usuario", cod);
+                tb_usuarioBindingSource.Position = reg;
+            }
+        }
     }
 }

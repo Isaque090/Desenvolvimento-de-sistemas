@@ -181,6 +181,7 @@
             this.btnPesquisar.TabIndex = 14;
             this.btnPesquisar.Text = "Pesquisar";
             this.btnPesquisar.UseVisualStyleBackColor = true;
+            this.btnPesquisar.Click += new System.EventHandler(this.btnPesquisar_Click);
             // 
             // btnNovo
             // 
@@ -256,6 +257,7 @@
             this.tableAdapterManager.BackupDataSetBeforeUpdate = false;
             this.tableAdapterManager.tb_clienteTableAdapter = null;
             this.tableAdapterManager.tb_fornecedorTableAdapter = null;
+            this.tableAdapterManager.tb_produtosTableAdapter = null;
             this.tableAdapterManager.tb_usuarioTableAdapter = this.tb_usuarioTableAdapter;
             this.tableAdapterManager.UpdateOrder = ProjetoEstoque.bancoDataSet1TableAdapters.TableAdapterManager.UpdateOrderOption.InsertUpdateDelete;
             // 
